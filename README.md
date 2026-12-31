@@ -4,20 +4,13 @@
 
 ---
 
+### root@mahmud:~# cat name.txt
+
+MAHMUD KHAN
+
 ### root@mahmud:~# whoami
 
-Build, secure, and automate systems.
-
-### root@mahmud:~# neofetch
-
-​```yaml
-OS        : Linux / Windows
-Role      : System Administrator
-Focus     : Cybersecurity
-Shell     : Bash / PowerShell
-Languages : PHP / Python
-Status    : Active (running)
-​```
+System Administrator • Cybersecurity Specialist • Programmer
 
 ---
 
@@ -30,9 +23,13 @@ Status    : Active (running)
 ### root@mahmud:~# systemctl status career
 
 ​```text
-● career.service - Professional Development
+● career.service - Professional Career
   Loaded: loaded (enabled)
   Active: active (running)
+
+  Role    : System Administrator
+  Company : AkijBashir Group
+  Focus   : Infrastructure, Security & Automation
 
   Always learning. Always building.
 ​```
@@ -43,7 +40,7 @@ Status    : Active (running)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=39d353)](https://mahmudkhan.online)
 
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=39d353)](https://github.com/mahmudkh-it)
+[![YouTube](https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=39d353)](https://www.youtube.com/@rootadda)
 
 ---
 
